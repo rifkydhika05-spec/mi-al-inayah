@@ -1,0 +1,8 @@
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(app|bootstrap|config|database|docs|lang|resources|routes|sql|storage|tests|vendor)(/|$) - [F,L,NC]
+</IfModule>
+<FilesMatch "^(\.env.*|artisan|composer\.(json|lock)|config\.php|setup-admin\.php|phpunit\.xml|README\.md|\.gitignore)$">
+    Require all denied
+</FilesMatch>

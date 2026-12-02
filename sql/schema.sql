@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS mi_al_inayah CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE mi_al_inayah;
+CREATE TABLE IF NOT EXISTS users(id INT AUTO_INCREMENT PRIMARY KEY,username VARCHAR(80) UNIQUE NOT NULL,password_hash VARCHAR(255) NOT NULL,role ENUM('Administrator','Editor') NOT NULL DEFAULT 'Editor',active TINYINT NOT NULL DEFAULT 1,failed_attempts INT NOT NULL DEFAULT 0,locked_until DATETIME NULL,created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS settings(`key` VARCHAR(100) PRIMARY KEY,`value` TEXT NULL);
+CREATE TABLE IF NOT EXISTS content(id INT AUTO_INCREMENT PRIMARY KEY,module VARCHAR(40) NOT NULL,title VARCHAR(255) NOT NULL,body TEXT NULL,image VARCHAR(255) NULL,meta JSON NULL,status ENUM('draft','published') DEFAULT 'published',featured TINYINT DEFAULT 0,sort_order INT DEFAULT 0,created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,INDEX(module,status));
+CREATE TABLE IF NOT EXISTS students(id INT AUTO_INCREMENT PRIMARY KEY,name VARCHAR(160) NOT NULL,gender ENUM('L','P') NOT NULL,class_name VARCHAR(30) NOT NULL,INDEX(class_name));
+CREATE TABLE IF NOT EXISTS messages(id INT AUTO_INCREMENT PRIMARY KEY,name VARCHAR(120) NOT NULL,contact VARCHAR(160) NOT NULL,subject VARCHAR(200) NOT NULL,message TEXT NOT NULL,status ENUM('unread','read','replied') DEFAULT 'unread',created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS activity_logs(id BIGINT AUTO_INCREMENT PRIMARY KEY,user_id INT NULL,action VARCHAR(80) NOT NULL,description VARCHAR(255),created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+INSERT IGNORE INTO settings VALUES ('school_name','MI Al Inayah Jakarta Timur'),('school_address',''),('school_email',''),('school_phone',''),('school_whatsapp',''),('maps_url',''),('instagram',''),('ppdb_status','Belum dibuka'),('ppdb_year',''),('students_public','0'),('school_tagline','Belajar, Bertumbuh, Berprestasi');

@@ -1,0 +1,7 @@
+@extends('layouts.public')
+@php($title = $module === 'information' ? 'Informasi Madrasah' : \App\Support\School::MODULES[$module])
+@section('title', $title)
+@section('content')
+<section class="page-hero"><div class="container"><p class="eyebrow"><a href="{{ route('home') }}">BERANDA</a> / {{ strtoupper($title) }}</p><h1>{{ $title }}</h1><p>Informasi {{ strtolower($title) }} yang telah diterbitkan oleh pihak sekolah.</p></div></section>
+<section class="section"><div class="container"><form class="search-form" method="get"><label for="q">Cari {{ strtolower($title) }}</label><div><input id="q" name="q" value="{{ request('q') }}" placeholder="Ketik kata kunci..."><button class="button dark">Cari</button></div></form><div class="card-grid">@forelse($items as $item)<a class="content-card" href="{{ route('public.detail', [$item->module, $item->slug]) }}">@if($item->image_path)<img src="{{ asset('storage/'.$item->image_path) }}" alt="{{ $item->image_alt ?: $item->title }}" loading="lazy">@else<div class="image-placeholder">MI AL-INAYAH</div>@endif<div class="content-card-body"><span class="badge">{{ $item->category ?: \App\Support\School::MODULES[$item->module] }}</span><h2>{{ $item->title }}</h2><p>{{ $item->summary ?: \Illuminate\Support\Str::limit($item->body, 130) }}</p><span class="text-link">Baca selengkapnya →</span></div></a>@empty<div class="empty">Informasi belum tersedia. Silakan kembali lagi setelah sekolah menerbitkannya.</div>@endforelse</div><div class="pagination">{{ $items->links() }}</div></div></section>
+@endsection

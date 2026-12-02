@@ -1,0 +1,66 @@
+/* Pendaftaran: supplied reference, with a direct WhatsApp chat link. */
+.ppdb-page{--ppdb-cream:#fffaf4;--ppdb-ink:#34213f;--ppdb-muted:#8b818e;background:var(--ppdb-cream);color:var(--ppdb-ink);font-family:'DM Sans',sans-serif}
+.ppdb-page .container{width:min(1264px,calc(100% - 112px))}
+.ppdb-page h1,.ppdb-page h2,.ppdb-page h3{font-family:'Plus Jakarta Sans',sans-serif;color:var(--ppdb-ink)}
+.ppdb-page .p3l-header{position:relative;background:var(--ppdb-cream)}
+.ppdb-page .p3l-nav{min-height:120px;gap:20px}
+.ppdb-page .p3l-brand{font-size:21px;min-width:245px}
+.ppdb-page .p3l-brand img,.ppdb-page .home-brand-crest{width:55px;height:55px;flex-basis:55px}
+.ppdb-page .home-brand-crest{font-size:0;border:0;border-radius:0;background:url('admin-reference.png') -64.7px -63.1px / 1501.2px 998.1px no-repeat}
+.ppdb-page .p3l-brand small{font-size:8px;letter-spacing:.08em}
+.ppdb-page .public-admin-link{display:none}
+.ppdb-page .p3l-header nav{gap:30px}.ppdb-page .p3l-header nav a{font-size:13px;padding:40px 0}
+.ppdb-page .p3l-nav-cta{min-width:202px;min-height:48px;font-size:12px}
+.ppdb-banner{padding:0;background:var(--ppdb-cream);overflow:hidden}
+.ppdb-banner img{display:block;width:100%;height:auto;aspect-ratio:2011/768;object-fit:cover}
+.ppdb-intro{padding:47px 0 37px}
+.ppdb-eyebrow{font-size:10px;font-weight:700;letter-spacing:.1em;line-height:1.5;margin:0 0 16px}
+.ppdb-intro .ppdb-eyebrow{margin-bottom:24px}
+.ppdb-intro h1{font-size:clamp(30px,3.2vw,47px);line-height:1.25;letter-spacing:-.05em;margin:0 0 18px;font-weight:800}
+.ppdb-intro>.container>p:not(.ppdb-eyebrow){font-size:16px;line-height:1.7;color:var(--ppdb-muted);margin:0}
+.ppdb-requirements{padding:42px 0;background:#f2ece4}
+.ppdb-requirements-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:68px;align-items:center}
+.ppdb-requirements-card{background:#fff;border-radius:20px;padding:30px 27px 60px}
+.ppdb-requirements h2{font-size:28px;letter-spacing:-.035em;line-height:1.35;margin:0 0 16px}
+.ppdb-requirements-card>p{font-size:14px;color:var(--ppdb-muted);margin:0 0 27px}
+.ppdb-requirements-card ul{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.ppdb-requirements-card li{font-size:14px;color:#716777;display:flex;gap:14px;align-items:start}
+.ppdb-requirements-card li>span{font-size:16px;color:#7e5d91;line-height:1.3}
+.ppdb-transparency p{font-size:16px;line-height:1.75;color:var(--ppdb-muted);margin:0 0 27px}
+.ppdb-transparency strong{font-size:14px;line-height:1.75;display:block;font-weight:600}
+.ppdb-official{padding:34px 0 10px}.ppdb-official article{padding:25px 0;border-bottom:1px solid #ebe3e9;overflow-wrap:anywhere}.ppdb-official h2{font-size:25px;letter-spacing:-.035em;margin:0 0 15px}.ppdb-official article>p,.ppdb-official article>div{font-size:15px;line-height:1.85;color:#7a6d81}.ppdb-official a{display:inline-block;color:#316cf5;font-size:14px;margin-top:16px;font-weight:600}
+.ppdb-process{padding:53px 0 34px}
+.ppdb-process h2,.ppdb-faq h2{font-size:36px;line-height:1.3;letter-spacing:-.045em;margin:0 0 35px;font-weight:700}
+.ppdb-process-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px;list-style:none;padding:32px 0 0;margin:0 0 54px}
+.ppdb-process-steps li>span{display:grid;place-items:center;background:#ffd16b;border-radius:99px;width:42px;height:42px;font-size:15px;font-weight:700;margin-bottom:22px}
+.ppdb-process-steps li:nth-child(even)>span{background:#e7dff1}
+.ppdb-process-steps h3{font-size:20px;line-height:1.4;letter-spacing:-.035em;margin:0 0 10px}
+.ppdb-process-steps p{font-size:13px;line-height:1.7;color:var(--ppdb-muted);margin:0;max-width:245px}
+.ppdb-invitation h2{font-size:34px;margin:0 0 12px}
+.ppdb-invitation p{font-size:15px;line-height:1.7;color:var(--ppdb-muted);margin:0 0 27px}
+.ppdb-whatsapp{display:flex;align-items:center;gap:19px;background:#e4f2e7;border-radius:20px;padding:28px 31px;min-height:148px}
+.ppdb-whatsapp-symbol{display:grid;place-items:center;flex:0 0 48px;width:48px;height:48px;border-radius:50%;background:#cae8d2;color:#2b7b58}
+.ppdb-whatsapp-symbol svg{width:30px;height:30px}
+.ppdb-whatsapp-copy{min-width:0}.ppdb-whatsapp-copy h3{font-size:22px;letter-spacing:-.035em;margin:0 0 7px}.ppdb-whatsapp-copy p{font-size:14px;line-height:1.6;color:#839e8a;margin:0}
+.ppdb-whatsapp-button{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;flex-shrink:0;background:#1b744e;color:white;border-radius:99px;padding:13px 22px;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s}
+.ppdb-whatsapp-button svg{width:20px;height:20px;flex-shrink:0}.ppdb-whatsapp-button>span{margin-left:32px}
+.ppdb-whatsapp-button:hover{background:#115d3c}
+.ppdb-external-link{display:inline-block;margin-top:18px;font-size:13px;color:#2c7054;border-bottom:1px solid #a3c6af;padding-bottom:3px}
+.ppdb-faq{padding:62px 0 83px}.ppdb-faq h2{margin-bottom:28px}
+.ppdb-faq-list details{border-bottom:1px solid #e9e1e6;padding:0 0 16px;margin-bottom:14px}
+.ppdb-faq-list summary{position:relative;list-style:none;padding:12px 32px 8px 0;font-family:'Plus Jakarta Sans',sans-serif;font-size:18px;line-height:1.5;font-weight:600;letter-spacing:-.025em;cursor:pointer}
+.ppdb-faq-list summary::-webkit-details-marker{display:none}
+.ppdb-faq-list summary:after{content:'+';position:absolute;right:10px;top:11px;font-size:20px;color:#76697f}
+.ppdb-faq-list details[open] summary:after{content:'−'}
+.ppdb-faq-list details>div{font-size:14px;line-height:1.8;color:var(--ppdb-muted);padding:4px 35px 4px 0;max-width:1120px}
+.ppdb-faq-list a{color:#1b744e;text-decoration:underline;text-underline-offset:3px}
+.ppdb-page .p3l-footer{margin:0;padding:55px 0 25px;min-height:360px;background:#182b4a}
+.ppdb-page .p3l-footer-grid{grid-template-columns:1.65fr 1fr 1fr 1fr;gap:45px;min-height:190px}
+.ppdb-page .p3l-footer-about strong{font-size:30px;letter-spacing:-.02em}.ppdb-page .p3l-footer-about p{font-size:13px}.ppdb-page .p3l-footer h3{font-size:13px;color:#ffe199}.ppdb-page .p3l-footer a{font-size:12px}.ppdb-page .p3l-footer-bottom{margin-top:0;padding-top:22px;font-size:10px}
+.ppdb-page a:focus-visible,.ppdb-page summary:focus-visible{outline:3px solid #316cf5;outline-offset:5px}
+@media(max-width:1200px){.ppdb-page .p3l-brand{min-width:190px;font-size:17px}.ppdb-page .p3l-header nav{gap:20px}.ppdb-page .p3l-header nav a{font-size:11px}.ppdb-page .p3l-nav-cta{min-width:150px;font-size:11px}.ppdb-requirements-grid{gap:45px}.ppdb-requirements h2{font-size:25px}.ppdb-whatsapp-button{font-size:12px;padding:12px 18px}.ppdb-whatsapp-button>span{margin-left:10px}.ppdb-whatsapp-copy p{font-size:12px}.ppdb-whatsapp-copy h3{font-size:20px}}
+@media(max-width:900px){.ppdb-page .container{width:calc(100% - 64px)}.ppdb-page .p3l-nav{min-height:92px}.ppdb-page .p3l-brand{min-width:160px;font-size:15px}.ppdb-page .p3l-header nav{gap:17px}.ppdb-page .p3l-header nav a{font-size:10px}.ppdb-page .p3l-nav-cta{min-width:130px;font-size:10px}.ppdb-requirements-grid{gap:28px}.ppdb-requirements-card{padding:24px}.ppdb-requirements h2{font-size:22px}.ppdb-transparency p{font-size:14px}.ppdb-process h2,.ppdb-faq h2{font-size:30px}.ppdb-process-steps{gap:23px}.ppdb-process-steps h3{font-size:17px}.ppdb-process-steps p{font-size:12px}.ppdb-invitation h2{font-size:29px}.ppdb-whatsapp{flex-wrap:wrap;padding:24px}.ppdb-whatsapp-button{margin-left:67px}}
+@media(max-width:820px){.ppdb-page .p3l-menu-button{display:block}.ppdb-page .p3l-header nav{display:none;top:92px;z-index:30;background:#fffaf4}.ppdb-page .p3l-header nav.open{display:flex}.ppdb-page .p3l-header nav a{font-size:14px;padding:12px 5px}.ppdb-page .p3l-nav{gap:16px}.ppdb-page .p3l-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;min-height:0}.ppdb-page .p3l-footer-about{grid-column:auto}.ppdb-page .p3l-footer-bottom{margin-top:35px}}
+@media(max-width:640px){.ppdb-page .container{width:calc(100% - 40px)}.ppdb-page .p3l-nav{min-height:80px}.ppdb-page .p3l-header nav{top:80px}.ppdb-page .p3l-brand{font-size:15px;min-width:0}.ppdb-page .p3l-brand img,.ppdb-page .home-brand-crest{width:40px;height:40px;flex-basis:40px}.ppdb-page .home-brand-crest{background-position:-47.06px -45.88px;background-size:1091.76px 725.88px}.ppdb-page .p3l-brand small{font-size:6px}.ppdb-page .p3l-nav-cta{display:none}.ppdb-banner img{aspect-ratio:2011/900;object-position:center}.ppdb-intro{padding:24px 0 28px}.ppdb-eyebrow{font-size:8px;margin-bottom:13px}.ppdb-intro h1{font-size:29px;line-height:1.3;margin-bottom:15px}.ppdb-intro>.container>p:not(.ppdb-eyebrow){font-size:13px}.ppdb-admission-status{font-size:10px}.ppdb-requirements{padding:28px 0}.ppdb-requirements-grid{grid-template-columns:1fr;gap:28px}.ppdb-requirements-card{padding:25px 22px;border-radius:16px}.ppdb-requirements h2{font-size:23px}.ppdb-requirements-card>p{font-size:12px}.ppdb-requirements-card li{font-size:13px}.ppdb-transparency p{font-size:14px}.ppdb-transparency strong{font-size:13px}.ppdb-process{padding:34px 0 20px}.ppdb-process h2,.ppdb-faq h2{font-size:29px;margin-bottom:25px}.ppdb-process-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 22px;margin-bottom:37px}.ppdb-process-steps li>span{width:35px;height:35px;font-size:12px;margin-bottom:15px}.ppdb-process-steps h3{font-size:17px}.ppdb-process-steps p{font-size:12px}.ppdb-invitation h2{font-size:26px;line-height:1.3;margin-bottom:14px}.ppdb-invitation p{font-size:13px}.ppdb-whatsapp{display:grid;grid-template-columns:38px minmax(0,1fr);gap:16px;padding:20px;border-radius:16px}.ppdb-whatsapp-symbol{width:38px;height:38px}.ppdb-whatsapp-symbol svg{width:25px;height:25px}.ppdb-whatsapp-copy h3{font-size:19px}.ppdb-whatsapp-copy p{font-size:12px}.ppdb-whatsapp-button{grid-column:1 / -1;margin:0;width:100%;font-size:12px;padding:12px 14px;min-height:46px;gap:8px;flex-shrink:1}.ppdb-whatsapp-button>span{margin-left:auto}.ppdb-faq{padding:38px 0 42px}.ppdb-faq-list summary{font-size:15px}.ppdb-faq-list details>div{font-size:13px;padding-right:12px}.ppdb-page .p3l-footer{padding:40px 0 24px;min-height:0}.ppdb-page .p3l-footer-grid{gap:26px 20px}.ppdb-page .p3l-footer-about{grid-column:1 / -1}.ppdb-page .p3l-footer-about strong{font-size:25px}.ppdb-page .p3l-footer-bottom{margin-top:30px;font-size:9px}}
+@media(prefers-reduced-motion:reduce){.ppdb-whatsapp-button{transition:none}}
+@media(max-width:640px){.ppdb-intro .ppdb-eyebrow{margin-bottom:13px}.ppdb-process-steps{padding-top:0}}
